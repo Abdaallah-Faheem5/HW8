@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    * {
+      margin: 0;
+      box-sizing: border-box;
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+      scroll-behavior: smooth;
+    }
+    .hero {
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-image: url(./assets/hero.jpg);
+      background-size: cover;
+      background-position: center;
+    }
+    .layer {
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.279);
+    }
+    header {
+      width: 100%;
+      padding: 20px 50px;
+      display: flex;
+      justify-content: space-between;
+      position: fixed;
+    }
+    .logo {
+      color: rgb(218, 128, 25);
+      font-size: 30px;
+      font-weight: bold;
+    }
+    .link a {
+      color: rgb(224, 107, 17);
+      font-size: 20px;
+      font-weight: bold;
+      margin-left: 30px;
+      padding: 10px;
+    }
+    .link a:hover {
+      background-color: #ffffff8e;
+      transition: 0.5s;
+
+    }
+    a{
+        text-decoration: none;
+    }
+    .logo:hover{
+        color: #ce0c0c;
+        transition: 0.5s;
+    }
+    .mane {
+      color: white;
+      text-align: center;
+      margin-top: 200px;
+    }
+    .mane h1 {
+      font-size: 50px;
+      margin-bottom: 15px;
+    }
+    .mane h3 {
+      font-size: 30px;
+      font-weight: normal;
+    }
+    .mane button {
+      margin-top: 30px;
+      padding: 15px 30px;
+      font-size: 20px;
+      font-weight: bold;
+      border: none;
+      outline: none;
+      background-color: #c95000;
+      color: #f9f3f3;
+      cursor: pointer;
+    }
+    .mane button:active{
+        cursor: progress;
+    }
+    .mane button:hover {
+      background-color: #ffffff8e;
+      transform: scale(1.1);
+      transition: 0.5s;
+      color: #000000;
+    }
+    .head2 {
+      text-align: center;
+      margin-top: 50px;
+      font-size: 40px;
+      font-weight: bold;
+
+    }
+    p {
+      width: 80%;
+      margin: 20px auto;
+      font-size: 20px;
+      text-align: center;
+      line-height: 1.6;
+    }
+    hr {
+      width: 20%;
+      margin: 30px auto;
+      border: 3px solid #000000;
+      border-radius: 5px;
+    }
+    .our-work {
+      
+      display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .imgs {
+      width: 80%;
+      margin-bottom: 50px;
+      display: flex;
+      flex-wrap: wrap;
+        gap: 10px;
+    }
+    .contact {
+      background-color: #000dff;
+      padding-bottom: 50px;
+      width: 100vw;
+      height: 100vh;
+    }
+
+    .cards {
+      width: 80%;
+      margin: 20px auto;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .cards div {
+      background-color: #ffffff;
+      padding: 60px;
+      border-radius: 50%;
+      width: 30%;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+    .newsletter {
+      width: 100vw;
+      height: 50vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+    input{
+      padding: 15px;
+      
+    }
+    .btn{
+      background-color: #2500c9;
+      color: #ffffff;
+      padding: 15px;
+      
+    }
+    .foter{
+      height: 20vh;
+      background-color: #2500c9;
+      color: #ffffff;
+      padding: 30px;
+
+    }
+    .pointer{
+        background-color: #c95000;
+        padding-top: 5px;
+        border-radius: 50%;
+        position: fixed;
+        bottom: 20px;
+        right: 20px;   
+        
+    }
+  </style>
+  <body>
+    <section class="hero" id="Home">
+        <div class="layer">
+            <header>
+                <a href="./index.html">
+                    <h1 class="logo">
+                    LOGO
+                </h1>
+                </a>
+                <div class="link">
+                    <a href="#Home">Home</a>
+                    <a href="#our-work">Our Work</a>
+                    <a href="#Features">Features</a>
+                    <a href="#newsletter">NewLetter</a>
+                </div>
+            </header>
+            <div class="mane" >
+                <h1>Responsive Flexbox Template</h1>
+                <h3>Done by Faheem</h3>
+                <button>Download</button>
+            </div>
+        </div>
+    </section>
+    <section class="our-work" id="our-work">
+        <h2 class="head2">Some of Our Work</h2>
+        <p>Lorem ipsum dolor sit amet adipisicing. Voluptatibus ut ab veritatis perspiciatis voluptates repudiandae porro, eligendi quasi! Numquam, quam perspiciatis! Molestiae ipsa harum, laboriosam facilis eos nobis repudiandae quae.</p>
+        <hr>
+        <div class="imgs">
+        
+            <img src="./assets/coast.jpg" alt="" width="40%">
+        
+        
+            <img src="./assets/island.jpg" alt="" width="55%">
+        
+        
+            <img src="./assets/balloon.jpg" alt="" width="55%">
+        
+        
+            <img src="./assets/mountain.jpg" alt="" width="40%">
+        
+        </div>
+    </section >
+    <section class="contact" id="Features" >
+         <h2 class="head2" style="padding: 20px;">Some of Our Work</h2>
+        <p>Lorem ipsum dolor sit amet adipisicing. Voluptatibus ut ab veritatis perspiciatis voluptates repudiandae porro, eligendi quasi! Numquam, quam perspiciatis! Molestiae ipsa harum, laboriosam facilis eos nobis repudiandae quae.</p>
+        <hr>
+        <div class="cards">
+        <div>
+          <h1 style="font-size: 25px; text-align: center;">
+            Contact Us:
+          </h1>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ea animi sed quasi amet, qui nisi ratione </p>
+        </div>
+         <div >
+          <h1 style="font-size: 25px; text-align: center;">
+            Contact Us:
+          </h1>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ea animi sed quasi amet, qui nisi ratione </p>
+        </div>
+         <div>
+          <h1 style="font-size: 25px; text-align: center;">
+            Contact Us:
+          </h1>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ea animi sed quasi amet, qui nisi ratione </p>
+        </div>
+        </div>
+    </section>
+    <section class="newsletter" id="newsletter">
+		<h3 class="title">Join Our NewsLetter</h3>
+		<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam id felis et ipsum bibendum ultrices. Morbi
+			vitae pulvinar velit. Sed aliquam dictum sapien, id sagittis augue malesuada eu.</p>
+		<hr>
+
+		<form>
+			<input type="email" placeholder="Email">
+			<a href="#" class="btn">Subscribe now</a>
+		</form>
+	</section>
+  <section class="foter">
+        <p>
+          Made by Abdallah Faheem. images courtesy to unsplash. <br>
+          No attribution required. you can remove this footer.
+        </p>
+  </section>
+  <a href="#Home" class="pointer">
+    <img src="./assets/pointers.png" alt="">
+  </a>
+  </body>
+</html>
